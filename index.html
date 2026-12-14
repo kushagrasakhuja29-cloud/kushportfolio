@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Selected photography, posters, graphic design and moving image work.">
+  <title>YOUR NAME — Creative Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#home" aria-label="Back to top">YN<span>®</span></a>
+    <nav class="nav-links">
+      <a href="#work">WORK</a>
+      <a href="#about">ABOUT</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+    <a class="availability" href="#contact"><span></span> AVAILABLE FOR WORK</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-topline"><span>INDEPENDENT CREATIVE PORTFOLIO</span><span>2026 — 2027</span></div>
+      <div class="hero-main">
+        <div>
+          <p class="eyebrow">PHOTOGRAPHY / DESIGN / MOVING IMAGE</p>
+          <h1>MAKING<br>THINGS<br><em>MEAN</em><span>.</span></h1>
+        </div>
+        <div class="hero-aside">
+          <p>Hey, I'm <strong>YOUR NAME</strong> — a visual creative exploring stories through images, type, colour and moving visuals.</p>
+          <a class="round-link" href="#work">EXPLORE<br>MY WORK <span>↘</span></a>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <span>SCROLL TO EXPLORE ↓</span>
+        <span>BASED IN INDIA</span>
+        <span>VISUAL STORIES, LOUD IDEAS.</span>
+      </div>
+      <div class="marquee"><div class="marquee-track">
+        <span>★ SELECTED WORK</span><span>PHOTOGRAPHY</span><span>POSTERS</span><span>MOTION</span><span>GRAPHIC EXPERIMENTS</span>
+        <span>★ SELECTED WORK</span><span>PHOTOGRAPHY</span><span>POSTERS</span><span>MOTION</span><span>GRAPHIC EXPERIMENTS</span>
+      </div></div>
+    </section>
+
+    <section class="work-section" id="work">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / THE GOOD STUFF</p><h2>SELECTED<br>WORK<span>.</span></h2></div>
+        <p class="section-note">A collection of visual experiments, observations and ideas. Pick a category and take a look around.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter active" data-filter="all">ALL WORK <sup>06</sup></button>
+        <button class="filter" data-filter="photography">PHOTOGRAPHY</button>
+        <button class="filter" data-filter="posters">POSTERS & DESIGN</button>
+        <button class="filter" data-filter="video">VIDEO & MOTION</button>
+      </div>
+      <div class="project-grid" id="project-grid">
+        <!-- Projects are generated from the projects array in script.js -->
+      </div>
+      <p class="grid-footnote">A WORK IN PROGRESS — MORE PROJECTS COMING SOON.</p>
+    </section>
+
+    <section class="statement">
+      <p class="eyebrow">A LITTLE BIT ABOUT THE PROCESS</p>
+      <p class="statement-line">CURIOUS BY NATURE.<br>VISUAL BY <span>CHOICE.</span></p>
+      <div class="statement-bottom"><span>LOOKING CLOSELY.</span><span>MAKING OFTEN.</span><span>STAYING CURIOUS. ↗</span></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-title"><p class="eyebrow">02 / THE PERSON BEHIND IT</p><h2>ABOUT<br>ME<span>.</span></h2></div>
+      <div class="about-copy">
+        <p class="about-lead">I’m a designer and image-maker interested in the little details that make a visual feel unforgettable.</p>
+        <p>I work across photography, poster design, typography and video. I enjoy experimenting with different formats, building visual worlds and finding interesting ways to tell stories.</p>
+        <div class="skills"><span>PHOTOGRAPHY</span><span>ART DIRECTION</span><span>POSTER DESIGN</span><span>TYPOGRAPHY</span><span>VIDEO EDITING</span><span>VISUAL RESEARCH</span></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">03 / HAVE SOMETHING IN MIND?</p>
+      <h2>LET'S MAKE<br><em>SOMETHING</em><br>GOOD<span>.</span></h2>
+      <div class="contact-bottom">
+        <a class="email-link" href="mailto:hello@example.com">HELLO@EXAMPLE.COM ↗</a>
+        <div class="social-links"><a href="#" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><a href="#" target="_blank" rel="noreferrer">BEHANCE ↗</a><a href="#" target="_blank" rel="noreferrer">LINKEDIN ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#home">YN<span>®</span></a><span>DESIGNED WITH CURIOSITY © 2026</span><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <div class="project-modal" id="project-modal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close project">×</button>
+      <div class="modal-media" id="modal-media"></div>
+      <div class="modal-info">
+        <p class="eyebrow" id="modal-category"></p>
+        <h2 id="modal-title"></h2>
+        <p id="modal-description"></p>
+        <span id="modal-year"></span>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+
+  <script>
+    (() => {
+      const glyphs = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%&*+-=?";
+      const selectors = [
+        ".hero h1",
+        ".section-heading h2",
+        ".statement-line",
+        ".about-title h2",
+        ".contact-section h2",
+        ".eyebrow",
+        ".nav-links a",
+        ".availability",
+        ".round-link",
+        ".hero-bottom span",
+        ".marquee span",
+        ".filter",
+        ".statement-bottom span",
+        ".skills span",
+        ".email-link",
+        ".social-links a",
+        "footer > span",
+        "footer > a:last-child",
+        ".project-grid .project-card"
+      ];
+
+      function textNodesWithin(element) {
+        const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
+        const nodes = [];
+        while (walker.nextNode()) {
+          if (walker.currentNode.nodeValue.trim()) nodes.push(walker.currentNode);
+        }
+        return nodes;
+      }
+
+      function scramble(element) {
+        if (element.dataset.scramblePlayed) return;
+        element.dataset.scramblePlayed = "true";
+
+        const nodes = textNodesWithin(element);
+        const originals = nodes.map(node => node.nodeValue);
+        const totalLength = originals.reduce((sum, value) => sum + [...value].length, 0);
+        if (!totalLength) return;
+
+        const startTime = performance.now();
+        const duration = 850;
+
+        function animate(now) {
+          const progress = Math.min((now - startTime) / duration, 1);
+          let position = 0;
+
+          nodes.forEach((node, nodeIndex) => {
+            const original = [...originals[nodeIndex]];
+            node.nodeValue = original.map(char => {
+              if (/\\s/.test(char)) {
+                position++;
+                return char;
+              }
+
+              const revealPoint = position / totalLength;
+              position++;
+              return progress >= revealPoint + 0.2
+                ? char
+                : glyphs[Math.floor(Math.random() * glyphs.length)];
+            }).join("");
+          });
+
+          if (progress < 1) {
+            requestAnimationFrame(animate);
+          } else {
+            nodes.forEach((node, index) => node.nodeValue = originals[index]);
+          }
+        }
+
+        requestAnimationFrame(animate);
+      }
+
+      const targets = [...document.querySelectorAll(selectors.join(","))];
+
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            scramble(entry.target);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+
+      targets.forEach(element => observer.observe(element));
+    })();
+  </script>
+</body>
+</html>
